@@ -1,0 +1,16 @@
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.exe
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.deps.json
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.runtimeconfig.json
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.runtimeconfig.dev.json
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.dll
+C:\Users\calma\source\repos\Assignment5.1\bin\Debug\net10.0\Assignment5.1.pdb
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.AssemblyInfoInputs.cache
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.AssemblyInfo.cs
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.csproj.CoreCompileInputs.cache
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.dll
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\refint\Assignment5.1.dll
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.pdb
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignment5.1.genruntimeconfig.cache
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\ref\Assignment5.1.dll
+C:\Users\calma\source\repos\Assignment5.1\obj\Debug\net10.0\Assignme.1591030E.Up2Date
