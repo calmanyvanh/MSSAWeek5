@@ -38,14 +38,17 @@ class Program
     }
     static bool ContainsDuplicate(int[] nums)
     {
-        HashSet<int> seen = new HashSet<int>(); //HashSet does not allow duplicates vs List or Array
+        Dictionary<int, int> numCounts = new Dictionary<int, int>();
         foreach (int num in nums)
         {
-            if (seen.Contains(num)) //checks whether number was alredy seen in the HashSet
+            if (numCounts.ContainsKey(num))
             {
-                return true;
+                return true; // Duplicate found
             }
-            seen.Add(num); //adds unseen number to the HashSet
+            else
+            {
+                numCounts[num] = 1; // Add number to dictionary
+            }
         }
         return false;
     }

@@ -26,11 +26,18 @@ class Program
     static int CalculateSumOfDigits(int num)
     {
         int sum = 0;
+        Console.WriteLine($"Calculating the sum of digits for: {num}");
         while (num != 0)
+        
         {
             sum += num % 10; // Returns and adds the last digit to sum
+
             num /= 10; // Removes the last digit
+
+            Console.WriteLine($"Current sum: {sum}, Remaining number: {num}");
+
         }
+        
         return sum;
     }
 }
